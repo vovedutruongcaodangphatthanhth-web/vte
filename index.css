@@ -1,0 +1,28 @@
+html {
+  scroll-behavior: smooth;
+}
+
+/* Ensure all elements with id have a nice scroll margin to avoid being covered by fixed header */
+section[id], div[id] {
+  scroll-margin-top: 115px !important;
+}
+
+/* Custom styles for professional scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #05070c;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #0f172a;
+  border: 1px solid #00ccff1a;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #00ccff33;
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Remix: Điện tử VTE - Hỗ Trợ KHKT",
+  "description": "Website giới thiệu Điện tử VTE - chuyên hỗ trợ dự án Khoa học Kỹ thuật, linh kiện điện tử và giải pháp STEM.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
